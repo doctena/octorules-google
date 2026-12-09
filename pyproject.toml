@@ -40,9 +40,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/doctena-org/octorules-google"
-Repository = "https://github.com/doctena-org/octorules-google"
-Issues = "https://github.com/doctena-org/octorules-google/issues"
+Homepage = "https://github.com/doctena/octorules-google"
+Repository = "https://github.com/doctena/octorules-google"
+Issues = "https://github.com/doctena/octorules-google/issues"
 
 [project.entry-points."octorules.providers"]
 google = "octorules_google:CloudArmorProvider"
