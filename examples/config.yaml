@@ -9,7 +9,7 @@
 # Locally:  gcloud auth application-default login
 # In CI:    Workload Identity Federation or service account key.
 #
-# Provider docs: https://github.com/doctena-org/octorules-google
+# Provider docs: https://github.com/doctena/octorules-google
 
 providers:
   google:

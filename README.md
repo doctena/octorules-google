@@ -1,6 +1,6 @@
 # octorules-google
 
-Google Cloud Armor provider for [octorules](https://github.com/doctena-org/octorules) — manages Cloud Armor security policy rules as YAML.
+Google Cloud Armor provider for [octorules](https://github.com/doctena/octorules) — manages Cloud Armor security policy rules as YAML.
 
 ## Installation
 
@@ -160,7 +160,7 @@ match:
     expression: "origin.region_code == 'US'"
 ```
 
-> **Rule-level metadata:** All Cloud Armor rules support the `octorules:` key for per-rule metadata — `ignored: true` to skip a rule during plan/sync, and `included`/`excluded` to restrict rules to specific providers. See [octorules core docs](https://github.com/doctena-org/octorules#rule-level-metadata) for syntax and examples.
+> **Rule-level metadata:** All Cloud Armor rules support the `octorules:` key for per-rule metadata — `ignored: true` to skip a rule during plan/sync, and `included`/`excluded` to restrict rules to specific providers. See [octorules core docs](https://github.com/doctena/octorules#rule-level-metadata) for syntax and examples.
 
 ## Linting
 
@@ -194,7 +194,7 @@ Lint rules are registered automatically when octorules-google is installed. CEL 
 ## Development
 
 ```bash
-git clone git@github.com:doctena-org/octorules-google.git
+git clone git@github.com:doctena/octorules-google.git
 cd octorules-google
 python -m venv .venv
 source .venv/bin/activate
